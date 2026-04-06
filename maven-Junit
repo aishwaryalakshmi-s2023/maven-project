@@ -1,0 +1,19 @@
+line { agent any tools { maven 'M3' } stages { stage('Chline {
+ agent any
+ tools {
+ maven 'M3'
+ }
+ stages {
+ stage('Checkout Git') {
+ steps {
+ git branch: 'main',
+ url: '<https://github.com/aishwaryalakshmi-s2023/maven-project.git>'
+ }
+ }
+ stage('Build and Test') {
+ steps {
+ bat 'mvn clean test'
+ }
+ }
+ }
+}eckout Git') { steps { git branch: 'main', url: '' } } stage('Build and Test') { steps { bat 'mvn clean test' } } } } 
